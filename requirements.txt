@@ -1,7 +1,8 @@
-streamlit
+ streamlit
 langchain
 langchain-community
 langchain-groq
+langchain-openai
 chromadb
 sentence-transformers
 pypdf
