@@ -12,7 +12,7 @@ def build_or_load_vectorstore():
         return Chroma(persist_directory=persist_dir, embedding_function=embeddings)
     
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    corpus_dir = os.path.join(base_dir, "data", "corpus")
+    corpus_path = os.path.join(base_dir, "data", "corpus")
     
     txt_loader = DirectoryLoader(corpus_dir, glob="*.txt", loader_cls=TextLoader, loader_kwargs={"encoding": "utf-8"})
     txt_docs = txt_loader.load()
