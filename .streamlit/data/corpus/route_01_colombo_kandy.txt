@@ -1,0 +1,6 @@
+Route Number: 01
+Route Name: Colombo Fort to Kandy
+Distance: 115 km
+Bus Classes Available: Normal, Semi-Luxury, Luxury, Super-Luxury
+Inter-provincial service managed under National Transport Commission (NTC).
+Travel Time: Approximately 3.5 to 4 hours via A1 Highway.

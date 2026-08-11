@@ -1,0 +1,6 @@
+Railway Line: Main Line
+Route: Colombo Fort to Kandy
+Distance: 120 km
+Key Express Trains: Podi Menike, Udarata Menike
+Average travel duration: 3 hours.
+Classes: 1st Class Observation, 2nd Class Reserved, 3rd Class Unreserved.
