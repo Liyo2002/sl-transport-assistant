@@ -6,7 +6,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 # Absolute Path එක සකසා ගැනීම
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CORPUS_DIR = os.path.join(BASE_DIR, "data", "corpus")
+CORPUS_DIR = os.path.join(BASE_DIR, ".streamlit", "data", "corpus")
 CHROMA_DIR = os.path.join(BASE_DIR, "chroma_db")
 
 def build_or_load_vectorstore():
